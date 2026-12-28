@@ -43,7 +43,7 @@ lake build
 bash ../.github/scripts/comparator-check.sh
 ```
 
-The repository-level `Lean projects` workflow selects this project when a file inside `3sum-apsp/` changes and runs the project build and configured Comparator acceptance checks.
+The repository-level `Lean projects` workflow is configured to select this project when a file inside `3sum-apsp/` changes and run the project build and configured Comparator acceptance checks. No run has been observed on this fork for this PR yet.
 
 ## Scope boundaries to preserve
 
