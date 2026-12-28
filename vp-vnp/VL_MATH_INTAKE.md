@@ -38,13 +38,13 @@ lake build
 lake env lean scripts/PrintAxioms.lean
 ```
 
-The repository-level CI additionally runs the Palomar Comparator acceptance script:
+The repository-level workflow is configured to run the Palomar Comparator acceptance script:
 
 ```bash
 bash ../.github/scripts/comparator-check.sh
 ```
 
-The workflow uses the project toolchain, Mathlib cache, comparator, nanoda and landrun pins. This note is inside the project directory so the existing `Lean projects` workflow selects `vp-vnp` and performs its configured build and comparator checks on this PR.
+The workflow uses the project toolchain, Mathlib cache, comparator, nanoda and landrun pins. This note is inside the project directory so the existing `Lean projects` workflow's changed-path detector selects `vp-vnp` when Actions are enabled. No run has been observed on this fork for this PR yet.
 
 ## Intake acceptance conditions
 
